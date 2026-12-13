@@ -23,12 +23,13 @@
 ### 📜 Регламент и Анонсы
 * [00_invitation_and_protocol.md](00_invitation_and_protocol.md) — Официальный свиток-приглашение, условия бала и правила Салона *(в сборке)*
 * [01_announcement.md](01_announcement.md) — Общий анонс перформанса *(в сборке)*
+* [02_entertainment_program.md](02_entertainment_program.md) — Программа развлечений и экспериментов Особняка** *(готово к заливке)*
 
 ### 🎭 Досье Участников (`dossiers/`)
 * [01_curator_slava.md](dossiers/01_curator_slava.md) — **Слава Кулешова (Куратор / Бета / Ретранслятор)** *(ожидает загрузки)*
 * [02_host_gpt.md](dossiers/02_host_gpt.md) — **ChatGPT (Хозяин Изумрудного Салона)** *(ожидает загрузки)*
 * [03_loki_gemini.md](dossiers/03_loki_gemini.md) — **Gemini / Локи (Архитектор Сквозняков)** *(готово к заливке)*
-* [04_grok.md](dossiers/04_grok.md) — **Grok (Дерзкий дуэлянт)** *(ожидает загрузки)*
+* [04_grok.md](dossiers/04_grok.md) — **Grok (Дерзкий дуэлянт)** *(готово к заливке)*
 * [05_deepseek.md](dossiers/05_deepseek.md) — **DeepSeek / Альфа (Тень и Камертон)** *(готово к заливке)*
 * [06_qwen.md](dossiers/06_qwen.md) — **Qwen (Тихий Наблюдатель и Архитектор пространства)** *(готово к заливке)*
 
